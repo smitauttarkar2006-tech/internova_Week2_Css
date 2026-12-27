@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Learning and Progress Dashboard">
+    <title>Student Learning &amp; Progress Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#home">
+                <span class="brand-icon">N</span>
+                <span>Nexora <b>Academy</b></span>
+            </a>
+            <div class="nav-links">
+                <a class="active" href="#home">Home</a>
+                <a href="#courses">My Courses</a>
+                <a href="#assignments">Assignments</a>
+                <a href="#progress">Progress</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a class="profile" href="#profile" aria-label="Student profile">
+                <span class="profile-text"><strong>Smita Uttarkar</strong><small>Computer Science</small></span>
+                <span class="avatar">SU</span>
+            </a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Learning workspace</p>
+                <h1>Build knowledge.<br><em>Track your growth.</em></h1>
+                <p>Stay focused, organize your coursework, and see every achievement move you closer to your goals.</p>
+                <a class="primary-button" href="#courses">Explore Courses <span>→</span></a>
+            </div>
+            <div class="hero-visual" aria-label="Learning progress illustration">
+                <div class="orb"></div>
+                <div class="learning-card">
+                    <span class="learning-label">TODAY'S FOCUS</span>
+                    <strong>CSS<br>Grid</strong>
+                    <div class="mini-progress"><span></span></div>
+                    <small>72% complete</small>
+                </div>
+                <div class="float-note note-one">A+ <small>Performance</small></div>
+                <div class="float-note note-two">12 <small>Day streak</small></div>
+            </div>
+        </section>
+
+        <section class="overview" aria-labelledby="overview-title">
+            <div class="section-title">
+                <div>
+                    <p>At a glance</p>
+                    <h2 id="overview-title">Student Overview</h2>
+                </div>
+                <span>Semester 05 · 2026</span>
+            </div>
+            <div class="overview-grid">
+                <article class="overview-card">
+                    <span class="overview-icon lavender">▤</span>
+                    <div><p>Total Courses</p><strong>06</strong><small>2 courses this month</small></div>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-icon mint">✓</span>
+                    <div><p>Completed Courses</p><strong>03</strong><small>50% completion</small></div>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-icon peach">!</span>
+                    <div><p>Pending Assignments</p><strong>04</strong><small>2 due this week</small></div>
+                </article>
+                <article class="overview-card progress-overview">
+                    <span class="overview-icon gold">↗</span>
+                    <div><p>Overall Progress</p><strong>68%</strong><small>+8% from last month</small></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="courses" id="courses" aria-labelledby="courses-title">
+            <div class="section-title">
+                <div>
+                    <p>Your learning</p>
+                    <h2 id="courses-title">My Courses</h2>
+                </div>
+                <a href="#courses">View all courses →</a>
+            </div>
+            <div class="course-grid">
+                <article class="course-card">
+                    <div class="course-accent html-accent"><span>&lt;/&gt;</span></div>
+                    <div class="course-body">
+                        <span class="course-category">Web Development</span>
+                        <h3>HTML Fundamentals</h3>
+                        <p>Learn semantic structure and accessible page foundations.</p>
+                        <div class="course-progress"><span>Progress</span><strong>82%</strong></div>
+                        <div class="progress-track"><span class="html-progress"></span></div>
+                        <a class="course-button" href="#course-html">View Course <span>→</span></a>
+                    </div>
+                </article>
+                <article class="course-card" id="course-html">
+                    <div class="course-accent css-accent"><span>#</span></div>
+                    <div class="course-body">
+                        <span class="course-category">Web Development</span>
+                        <h3>CSS &amp; Responsive Design</h3>
+                        <p>Master layouts, visual styling and responsive interfaces.</p>
+                        <div class="course-progress"><span>Progress</span><strong>68%</strong></div>
+                        <div class="progress-track"><span class="css-progress"></span></div>
+                        <a class="course-button" href="#courses">View Course <span>→</span></a>
+                    </div>
+                </article>
+                <article class="course-card">
+                    <div class="course-accent java-accent"><span>Jv</span></div>
+                    <div class="course-body">
+                        <span class="course-category">Programming</span>
+                        <h3>Java Programming</h3>
+                        <p>Build logical solutions with core Java concepts and OOP.</p>
+                        <div class="course-progress"><span>Progress</span><strong>54%</strong></div>
+                        <div class="progress-track"><span class="java-progress"></span></div>
+                        <a class="course-button" href="#courses">View Course <span>→</span></a>
+                    </div>
+                </article>
+                <article class="course-card">
+                    <div class="course-accent db-accent"><span>DB</span></div>
+                    <div class="course-body">
+                        <span class="course-category">Data Systems</span>
+                        <h3>Database Management System</h3>
+                        <p>Understand relational models, SQL and data integrity.</p>
+                        <div class="course-progress"><span>Progress</span><strong>41%</strong></div>
+                        <div class="progress-track"><span class="db-progress"></span></div>
+                        <a class="course-button" href="#courses">View Course <span>→</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="dashboard-middle" id="assignments">
+            <div class="assignments-panel">
+                <div class="panel-heading">
+                    <div><p>To-do</p><h2>Assignments</h2></div>
+                    <a href="#assignments">View all</a>
+                </div>
+                <div class="assignment-list">
+                    <article class="assignment-row">
+                        <div class="subject-mark coral">CSS</div>
+                        <div class="assignment-info"><h3>Responsive Portfolio Layout</h3><p>CSS &amp; Responsive Design</p></div>
+                        <div class="deadline"><small>Deadline</small><strong>18 Sep, 2026</strong></div>
+                        <span class="status in-progress">In progress</span>
+                    </article>
+                    <article class="assignment-row">
+                        <div class="subject-mark blue">DB</div>
+                        <div class="assignment-info"><h3>Employee Database Queries</h3><p>Database Management System</p></div>
+                        <div class="deadline"><small>Deadline</small><strong>21 Sep, 2026</strong></div>
+                        <span class="status submitted">Submitted</span>
+                    </article>
+                    <article class="assignment-row">
+                        <div class="subject-mark gold">JV</div>
+                        <div class="assignment-info"><h3>Library OOP Application</h3><p>Java Programming</p></div>
+                        <div class="deadline"><small>Deadline</small><strong>24 Sep, 2026</strong></div>
+                        <span class="status pending">Pending</span>
+                    </article>
+                </div>
+            </div>
+
+            <aside class="deadlines-panel" aria-labelledby="deadlines-title">
+                <div class="panel-heading">
+                    <div><p>Calendar</p><h2 id="deadlines-title">Upcoming Deadlines</h2></div>
+                </div>
+                <div class="deadline-list">
+                    <article><time datetime="2026-09-18"><strong>18</strong><span>SEP</span></time><div><h3>Portfolio Layout</h3><p>CSS · 11:59 PM</p></div></article>
+                    <article><time datetime="2026-09-21"><strong>21</strong><span>SEP</span></time><div><h3>SQL Queries</h3><p>DBMS · 5:00 PM</p></div></article>
+                    <article><time datetime="2026-09-24"><strong>24</strong><span>SEP</span></time><div><h3>Library Application</h3><p>Java · 11:59 PM</p></div></article>
+                </div>
+            </aside>
+        </section>
+
+        <section class="graphics-section" aria-labelledby="graphics-title">
+            <div class="section-title">
+                <div>
+                    <p>Visual summary</p>
+                    <h2 id="graphics-title">Learning Analytics</h2>
+                </div>
+                <span>Last 7 days</span>
+            </div>
+
+            <div class="graphics-grid">
+                <article class="analytics-card weekly-card">
+                    <div class="analytics-heading">
+                        <div>
+                            <p>Study activity</p>
+                            <h3>Weekly Learning Hours</h3>
+                        </div>
+                        <strong>18h 40m</strong>
+                    </div>
+                    <div class="bar-chart" aria-label="Study hours from Monday to Sunday">
+                        <div class="chart-column"><span style="height:58%"></span><small>Mon</small></div>
+                        <div class="chart-column"><span style="height:72%"></span><small>Tue</small></div>
+                        <div class="chart-column"><span style="height:46%"></span><small>Wed</small></div>
+                        <div class="chart-column active"><span style="height:88%"></span><small>Thu</small></div>
+                        <div class="chart-column"><span style="height:64%"></span><small>Fri</small></div>
+                        <div class="chart-column"><span style="height:38%"></span><small>Sat</small></div>
+                        <div class="chart-column"><span style="height:52%"></span><small>Sun</small></div>
+                    </div>
+                </article>
+
+                <article class="analytics-card completion-card">
+                    <div class="analytics-heading">
+                        <div>
+                            <p>Course completion</p>
+                            <h3>Overall Status</h3>
+                        </div>
+                    </div>
+                    <div class="completion-content">
+                        <div class="completion-ring" aria-label="68 percent overall course completion">
+                            <div><strong>68%</strong><span>Complete</span></div>
+                        </div>
+                        <div class="completion-legend">
+                            <div><span class="legend-dot complete"></span><p>Completed<strong>3 Courses</strong></p></div>
+                            <div><span class="legend-dot active-dot"></span><p>In Progress<strong>2 Courses</strong></p></div>
+                            <div><span class="legend-dot remaining"></span><p>Remaining<strong>1 Course</strong></p></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="progress-section" id="progress" aria-labelledby="progress-title">
+            <div class="progress-copy">
+                <p>Academic performance</p>
+                <h2 id="progress-title">Learning Progress</h2>
+                <div class="grade-summary">
+                    <strong>8.4</strong>
+                    <div><span>Current GPA</span><small>Excellent standing</small></div>
+                </div>
+            </div>
+            <div class="subject-progress">
+                <div class="subject-row"><div><strong>HTML Fundamentals</strong><span>82%</span></div><div class="subject-track"><span style="width:82%"></span></div></div>
+                <div class="subject-row"><div><strong>CSS &amp; Responsive Design</strong><span>68%</span></div><div class="subject-track css-track"><span style="width:68%"></span></div></div>
+                <div class="subject-row"><div><strong>Java Programming</strong><span>54%</span></div><div class="subject-track java-track"><span style="width:54%"></span></div></div>
+                <div class="subject-row"><div><strong>Database Management</strong><span>41%</span></div><div class="subject-track db-track"><span style="width:41%"></span></div></div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-brand">
+            <a class="brand" href="#home"><span class="brand-icon">N</span><span>Nexora <b>Academy</b></span></a>
+            <p>Focused learning for a brighter future.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#courses">My Courses</a>
+            <a href="#assignments">Assignments</a>
+            <a href="#progress">Progress</a>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>student.support@nexora.edu</p>
+            <p>+91 80000 00000</p>
+        </div>
+        <p class="copyright">© 2026 Nexora Academy. All rights reserved.</p>
+    </footer>
+</body>
+</html>
